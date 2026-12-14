@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WAF Developers is a small team of student developers learning by building real projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+<script src="js/join.js" defer></script>
+<title>Join the team | WAF Developers</title></head><body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/logo.png" alt="WAF Developers, home" width="81" height="44"></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+  <nav aria-label="Main"><ul id="nav-list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" aria-current="page">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul></nav>
+</div></header>
+<main>
+  <section class="hero wrap">
+    <h1>Add yourself to the team</h1>
+    <p class="lede">Fill in your details and add a photo. An admin checks each submission before it appears on the About page.</p>
+  </section>
+  <section class="section"><div class="wrap contact">
+    <form id="join-form">
+      <label>Full name<input name="name" maxlength="60" autocomplete="name" required></label>
+      <label>Role<input name="role" maxlength="60" placeholder="For example: Backend developer" required></label>
+      <label>One-line bio<textarea name="bio" maxlength="160"></textarea></label>
+      <label>GitHub link (optional)<input name="github" type="url" pattern="https?://.+" title="Start with https://" placeholder="https://github.com/your-username"></label>
+      <label>LinkedIn link (optional)<input name="linkedin" type="url" pattern="https?://.+" title="Start with https://" placeholder="https://www.linkedin.com/in/your-profile"></label>
+      <label>Photo (JPG, PNG or WebP)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+      <label>Invite code<input name="invite_code" autocomplete="off" required></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>I agree that my name, photo and these details are shown publicly on this website.</span></label>
+      <button class="btn primary" type="submit">Submit for review</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="aside">
+      <h2>Your card</h2>
+      <p>This is how you will appear. The photo is cropped to a passport shape automatically.</p>
+      <ul class="team" id="preview"></ul>
+    </aside>
+  </div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <span>&copy; <span id="year">2026</span> WAF Developers</span>
+  <span>Sheet 2 of 3: About</span>
+</div></footer>
+</body></html>

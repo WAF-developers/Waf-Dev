@@ -1,0 +1,7 @@
+[
+  { "name": "Wendo", "role": "Software developer", "bio": "Add a one-line bio.", "photo": "wendo.jpg" },
+  { "name": "Arnold Okelo", "role": "Software developer", "bio": "Add a one-line bio.", "photo": "" },
+  { "name": "Anne Kagwiria", "role": "Add a role", "bio": "Add a one-line bio.", "photo": "" },
+  { "name": "Becky Shania", "role": "Add a role", "bio": "Add a one-line bio.", "photo": "" },
+  { "name": "Frankline Odhiambo", "role": "Add a role", "bio": "Add a one-line bio.", "photo": "" }
+]
